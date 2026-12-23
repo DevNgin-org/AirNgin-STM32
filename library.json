@@ -1,0 +1,1 @@
+{"name":"AirNgin-STM32","version":"0.1.0","description":"Portable AirNgin command and telemetry codec","platforms":["ststm32"],"frameworks":["arduino","stm32cube"],"headers":"AirNgin.h","repository":{"type":"git","url":"https://github.com/DevNgin-org/AirNgin-STM32.git"}}

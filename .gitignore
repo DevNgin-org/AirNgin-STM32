@@ -1,0 +1,7 @@
+build/
+*.private.json
+device.txt
+*.bin
+*.elf
+*.map
+.pio/
