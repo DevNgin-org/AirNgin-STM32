@@ -46,3 +46,7 @@ Test scope covers host protocol tests, simulated GPIO, ARM compilation of the HA
 برای پروژهٔ CubeIDE فایل‌های سی را در Core/Src و هدرها را در Core/Inc کپی کنید. نمونهٔ دو کانال در ports/cube قرار دارد. خروجی اول PB1 و دوم PB10 است. ابتدا با خروجی بدون بار تست کنید. اتصال امن به بروکر را برنامهٔ خودتان برقرار می‌کند. پس از بررسی موضوع پیام، تابع relay_receive فرمان را بررسی می‌کند و سطح خوانده‌شدهٔ پایه را برای ارسال برمی‌گرداند. صفر یعنی پاسخی برای انتشار ندارید.
 
 برای آردوینو فایل زیپ را به کتابخانه‌ها اضافه کنید. نمونه‌های رله، دما و دریافت پاسخ مدباس داخل examples هستند. نمونه‌ها گزارش را روی سریال چاپ می‌کنند. برای اتصال شبکه باید تابع دریافت پیام و انتشار گزارش را به کلاینت خودتان وصل کنید. رمز و فایل خصوصی را در گیت قرار ندهید.
+
+## [Try it yourself](examples/DualSwitch)
+
+Register ch1 and ch2 with on/off values. Turn both on, then turn ch1 off. ch2 stays on. State lives in RAM and resets on reboot. Use unloaded PB1 and PB10. This codec example needs your authenticated transport to call handleMessage.
